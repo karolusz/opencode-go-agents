@@ -4,6 +4,10 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-compatible-purple)
 ![Architecture](https://img.shields.io/badge/Architecture-contract--first-orange)
 
+<div align="center">
+  <img src="./assets/gopher-agents.png" width="600" alt="Go Agents Team">
+</div>
+
 A contract-first workflow for designing, implementing, and reviewing Go systems using **OpenCode subagents**.
 
 This repository provides:
