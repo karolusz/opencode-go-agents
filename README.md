@@ -1,10 +1,8 @@
 # OpenCode Go Agents (Contract First Approach)
 
-![Go](https://img.shields.io/badge/Go-1.20%2B-blue?logo=go)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![OpenCode](https://img.shields.io/badge/OpenCode-compatible-purple)
 ![Architecture](https://img.shields.io/badge/Architecture-contract--first-orange)
-![Status](https://img.shields.io/badge/Status-stable-brightgreen)
 
 A contract-first workflow for designing, implementing, and reviewing Go systems using **OpenCode subagents**.
 
